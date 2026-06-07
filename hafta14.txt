@@ -1,0 +1,16 @@
+a = prompt("Enes mi, Yavuz mu?")
+
+if (a===' Enes'){
+
+    for(let i=0;i< a.length ;i++){
+        alert(a[i]);
+    }
+}else if{a==="Yasin"}{
+
+    for(let j=0; j<a.length;j++){
+       isim = car[j] + isim;
+       alert(isim);
+   }}
+else{
+    alert("yanlis isim");
+    }  
